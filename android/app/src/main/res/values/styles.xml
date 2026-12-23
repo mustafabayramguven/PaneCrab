@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Home" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+    <color name="start">#000000</color>
+    <color name="ic_bg">#241317</color>
+</resources>

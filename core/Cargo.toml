@@ -1,0 +1,25 @@
+[package]
+name = "panecrab_core"
+version = "0.1.0"
+edition = "2021"
+description = "PaneCrab: a TUI home screen. State, layout and drawing into a ratatui buffer"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = { version = "0.21", default-features = false }
+ratatui = { version = "0.30", default-features = false }
+unicode-width = "0.2"
+
+[dev-dependencies]
+# only the desktop preview (cargo run --example desk) needs a real terminal
+ratatui = { version = "0.30", default-features = false, features = ["crossterm"] }
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
+# unwind, not abort: a bug in the drawing code must not take the home screen down
+panic = "unwind"

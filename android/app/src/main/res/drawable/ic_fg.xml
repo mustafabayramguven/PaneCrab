@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three panes; the focused one is filled. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M37,33 H71 A4,4 0 0 1 75,37 V43 A4,4 0 0 1 71,47 H37 A4,4 0 0 1 33,43 V37 A4,4 0 0 1 37,33 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#F3E0D6" />
+    <path
+        android:fillColor="#FF7A5C"
+        android:pathData="M37,52 H50 A4,4 0 0 1 54,56 V71 A4,4 0 0 1 50,75 H37 A4,4 0 0 1 33,71 V56 A4,4 0 0 1 37,52 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FF7A5C" />
+    <path
+        android:pathData="M63,52 H71 A4,4 0 0 1 75,56 V71 A4,4 0 0 1 71,75 H63 A4,4 0 0 1 59,71 V56 A4,4 0 0 1 63,52 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#F3E0D6" />
+</vector>
